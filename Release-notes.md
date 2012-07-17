@@ -1,5 +1,11 @@
 ## 1.1
 
+* Portfolio setup
+
+    * Create Portfolio WP page
+    * Associate Portfolio WP page with Portfolio Template
+    * Create portfolio-template blog
+
 ## 1.0.3
 
 * Change URL of 'image-credits' pages to 'credits'
