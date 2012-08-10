@@ -21,7 +21,7 @@
 
 * help pages
 
-    * See http://openlab.citytech.cuny.edu/redmine/issues/641#note-18
+    * DONE - See http://openlab.citytech.cuny.edu/redmine/issues/641#note-18
 
 ## 1.0.3
 
