@@ -1,9 +1,14 @@
 ## 1.1
 
+* Software upgrades
+
+    * DONE - Run BP wizard
+    * DONE - Run WP Update Network wizard
+
 * Portfolio setup
 
-    * Create Portfolio WP page
-    * Associate Portfolio WP page with Portfolio Template
+    * DONE - Create Portfolio WP page
+    * DONE - Associate Portfolio WP page with Portfolio Template
     * DONE - Create portfolio-template blogs
 
 * xprofile
