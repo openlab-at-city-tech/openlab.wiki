@@ -17,7 +17,7 @@
 
 * template blogs
 
-    * make sure the blog templates (template-course, etc) are set to fully Public
+    * DONE - make sure the blog templates (template-course, etc) are set to fully Public
 
 * help pages
 
