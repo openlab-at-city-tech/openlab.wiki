@@ -13,7 +13,7 @@
 
 * xprofile
 
-    * Make the Department and Major fields required
+    * DONE - Make the Department and Major fields required
 
 * template blogs
 
