@@ -1,6 +1,7 @@
 ## 1.1.3
 
 * Run BuddyPress upgrade wizard
+* Activate Genesis Connect for BP plugin
 
 ## 1.1
 
