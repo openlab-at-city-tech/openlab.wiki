@@ -2,6 +2,7 @@
 
 * Run BuddyPress upgrade wizard
 * Activate Genesis Connect for BP plugin
+* Enter GF key from https://titlev.basecamphq.com/projects/8532394-openlab-sysadmin/posts/70432776/comments
 
 ## 1.1
 
