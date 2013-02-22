@@ -3,3 +3,9 @@
 1. Go To Pages -> Courses
 2. Under "Page Attributes", change "Template" from "Courses Archive" to "Group Archive"
 3. Repeat this procedure for Clubs, Projects, and Portfolios
+
+## Updating My-<group> pages to new single My-<group> Template
+
+1. Go To Pages -> My Courses
+2. Under "Page Attributes", change "Template" from "My Courses" to "My Group Template"
+3. Repeat this procedure for My Clubs and My Projects
