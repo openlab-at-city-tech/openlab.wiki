@@ -9,3 +9,7 @@
 1. Go To Pages -> My Courses
 2. Under "Page Attributes", change "Template" from "My Courses" to "My Group Template"
 3. Repeat this procedure for My Clubs and My Projects
+
+## Re-activate the citytech theme - since the citytech/styles.css header template was updated
+
+1. Switch the citytech theme off and then back on
