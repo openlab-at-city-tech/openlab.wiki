@@ -1,3 +1,6 @@
+## 1.1.5
+* Network activate Resize After Upload plugin (#844)
+
 ## 1.1.3
 
 * Run BuddyPress upgrade wizard
