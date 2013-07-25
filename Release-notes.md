@@ -3,6 +3,7 @@
 * Run WP Update Network wizard
 * Run BP Docs migration tool
 * Resave the Featured Content widget
+* Implement the .htaccess botnet redirect; see openlabdev.org .htaccess
 
 ## 1.1.5
 * Network activate Resize After Upload plugin (#844)
