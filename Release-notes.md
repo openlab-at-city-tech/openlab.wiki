@@ -1,3 +1,7 @@
+## 1.2.2
+* Run WP Update Network wizard
+* Run BP Docs migration tool
+
 ## 1.1.5
 * Network activate Resize After Upload plugin (#844)
 
