@@ -1,7 +1,6 @@
 ## 1.2.2
 * Check whether Achievements is running - loader file may have changed names
 * Run WP Update Network wizard
-* Run BP Docs migration tool
 * Resave the Featured Content widget
 * Implement the .htaccess botnet redirect; see openlabdev.org .htaccess
 
