@@ -1,3 +1,6 @@
+## 1.3
+.htaccess rule for bp-group-documents
+
 ## 1.2.2
 * Check whether Achievements is running - loader file may have changed names
 * Run WP Update Network wizard
