@@ -1,3 +1,7 @@
+## 1.3.1
+* Activate Grader on main site
+* Enable Twenty Thirteen
+
 ## 1.3
 .htaccess rule for bp-group-documents
 
