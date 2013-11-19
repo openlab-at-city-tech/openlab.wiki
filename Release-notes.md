@@ -1,3 +1,6 @@
+## 1.3.3
+* Add 'Alumni' account type in BP profile fields settings
+
 ## 1.3.1
 * Activate Grader on main site
 * Enable Twenty Thirteen
