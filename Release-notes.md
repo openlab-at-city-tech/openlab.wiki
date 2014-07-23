@@ -1,5 +1,6 @@
 ## 1.5
 * Run 'Update Network' script in the WP dashboard
+* Ensure that last_activity BP script has run correctly
 
 ## 1.3.3
 * Add 'Alumni' account type in BP profile fields settings
