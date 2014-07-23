@@ -1,3 +1,6 @@
+## 1.5
+* Run 'Update Network' script in the WP dashboard
+
 ## 1.3.3
 * Add 'Alumni' account type in BP profile fields settings
 
