@@ -1,6 +1,9 @@
 ## 1.5
 * Run 'Update Network' script in the WP dashboard
 * Ensure that last_activity BP script has run correctly
+* Network activate DLBlock plugin
+* Run dlblock migration tool (wp-admin/?dlblock_network_migrate=1)
+* Change .htaccess ms-files to ?dlb_download=$2
 
 ## 1.3.3
 * Add 'Alumni' account type in BP profile fields settings
