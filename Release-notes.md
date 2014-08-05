@@ -4,6 +4,11 @@
 * Network activate DLBlock plugin
 * Run dlblock migration tool (wp-admin/?dlblock_network_migrate=1). **BACK UP THIS DATA FIRST BECAUSE THE MIGRATOR IS FUNKY**
 * Change .htaccess ms-files to ?dlb_download=$2
+* .htaccess SSL redirect: 
+
+        RewriteCond %{HTTPS} !=on
+        RewriteRule .* https://%{SERVER_NAME}%{REQUEST_URI} [R,L]
+
 
 ## 1.3.3
 * Add 'Alumni' account type in BP profile fields settings
