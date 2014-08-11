@@ -8,6 +8,7 @@
 
         RewriteCond %{HTTPS} !=on
         RewriteRule .* https://%{SERVER_NAME}%{REQUEST_URI} [R,L]
+* Activate openlab-grade-comments plugin on main site (to filter comments on BP activity pages)
 
 
 ## 1.3.3
