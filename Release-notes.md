@@ -1,3 +1,6 @@
+## 1.5.3
+* Add 'Non-City Tech' to Account Type xprofile options
+
 ## 1.5
 * Run 'Update Network' script in the WP dashboard
 * Ensure that last_activity BP script has run correctly
