@@ -1,5 +1,7 @@
 ## 1.5.3
 * Add 'Non-City Tech' to Account Type xprofile options
+* Add 'Non-City Tech' xprofile field group
+* Add 'Email Address' to new xprofile field group
 
 ## 1.5
 * Run 'Update Network' script in the WP dashboard
