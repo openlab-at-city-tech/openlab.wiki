@@ -1,3 +1,7 @@
+## 1.5.4
+* Change 'Advertising...' Department xprofile option to 'Communication Design'
+* Replace instances of 'Advertising, Design and Graphic Arts' in xprofile table with 'Communication Design'
+
 ## 1.5.3
 * Add 'Non-City Tech' to Account Type xprofile options
 * Add 'Non-City Tech' xprofile field group
