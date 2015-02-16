@@ -2,6 +2,7 @@
 * Change 'Advertising...' Department xprofile option to 'Communication Design'
 * Replace instances of 'Advertising Design and Graphic Arts' in xprofile table with 'Communication Design'
 * Replace instances of 'Advertising Design and Graphic Arts' in groupmeta table with 'Communication Design' (meta_key = 'wds_departments')
+* Under "Student" xprofile fields, move 'Major' to the top of the list.
 
 ## 1.5.3
 * Add 'Non-City Tech' to Account Type xprofile options
