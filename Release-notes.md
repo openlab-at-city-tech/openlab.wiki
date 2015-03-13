@@ -1,3 +1,6 @@
+## 1.5.5
+* Add 'Biomedical Informatics' and 'Professional and Technical Writing' to Student and Faculty major/department field dropdowns
+
 ## 1.5.4
 * Change 'Advertising...' Department xprofile option to 'Communication Design'
 * Replace instances of 'Advertising Design and Graphic Arts' in xprofile table with 'Communication Design'
