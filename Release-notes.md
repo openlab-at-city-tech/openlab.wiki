@@ -1,3 +1,7 @@
+## 1.5.6
+* Add a Google Scholar field to use profiles
+* Delete the Delicious and FriendFeed fields
+
 ## 1.5.5
 * Add 'Biomedical Informatics' and 'Professional and Technical Writing' to Student and Faculty major/department field dropdowns
 
