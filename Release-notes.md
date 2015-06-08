@@ -1,3 +1,6 @@
+## 1.6
+* Theme switchover setup https://docs.google.com/document/d/19heKfXLD2OAFiSzaSBP3FnClVOZPRyPETsoXEbvy3YU/edit?usp=sharing_eid
+
 ## 1.5.6
 * Add a Google Scholar field to user profiles (Student, Faculty, and Staff)
 * Delete the Delicious and FriendFeed fields (Student, Faculty, and Staff)
