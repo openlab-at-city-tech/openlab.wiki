@@ -1,5 +1,6 @@
 ## 1.6
 * Theme switchover setup https://docs.google.com/document/d/19heKfXLD2OAFiSzaSBP3FnClVOZPRyPETsoXEbvy3YU/edit?usp=sharing_eid
+* Remove "link" etc from social media xprofile fields http://openlab.citytech.cuny.edu/redmine/issues/1571
 
 ## 1.5.6
 * Add a Google Scholar field to user profiles (Student, Faculty, and Staff)
