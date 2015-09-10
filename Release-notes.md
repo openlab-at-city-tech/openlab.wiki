@@ -1,3 +1,6 @@
+## 1.6.1
+* For Faculty and Staff, create Github and CUNY Academic Commons profile fields. For Students, create Github field. http://openlab.citytech.cuny.edu/redmine/issues/1698#change-11720
+
 ## 1.6
 * Theme switchover setup https://docs.google.com/document/d/19heKfXLD2OAFiSzaSBP3FnClVOZPRyPETsoXEbvy3YU/edit?usp=sharing_eid
 * Remove "link" etc from social media xprofile fields http://openlab.citytech.cuny.edu/redmine/issues/1571
