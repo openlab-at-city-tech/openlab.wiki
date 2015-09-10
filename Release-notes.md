@@ -1,5 +1,6 @@
 ## 1.6.1
 * For Faculty and Staff, create Github and CUNY Academic Commons profile fields. For Students, create Github field. http://openlab.citytech.cuny.edu/redmine/issues/1698#change-11720
+* At https://openlab.citytech.cuny.edu/wp-admin/post.php?post=2760&action=edit, add images for Destry and Tyler (see Downloads folder) http://openlab.citytech.cuny.edu/redmine/issues/1701
 
 ## 1.6
 * Theme switchover setup https://docs.google.com/document/d/19heKfXLD2OAFiSzaSBP3FnClVOZPRyPETsoXEbvy3YU/edit?usp=sharing_eid
