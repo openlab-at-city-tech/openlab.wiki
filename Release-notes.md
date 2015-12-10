@@ -1,3 +1,8 @@
+## 1.6.4
+* Run grunt and commit concatenated files
+* Bump OL_VERSION in wp-config.php
+* Add expires declarations for CSS and JS assets in .htaccess http://107.21.232.208/redmine/issues/1714#note-3
+
 ## 1.6.1
 * For Faculty and Staff, create Github and CUNY Academic Commons profile fields. For Students, create Github field. http://openlab.citytech.cuny.edu/redmine/issues/1698#change-11720
 * At https://openlab.citytech.cuny.edu/wp-admin/post.php?post=2760&action=edit, add images for Destry and Tyler (see Downloads folder) http://openlab.citytech.cuny.edu/redmine/issues/1701
