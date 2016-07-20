@@ -1,3 +1,6 @@
+## 1.7
+* Network enable "Hemingway" theme
+
 ## 1.6.5
 * Create 'search' Help page
 
