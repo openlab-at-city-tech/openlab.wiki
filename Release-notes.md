@@ -1,3 +1,6 @@
+## 1.7.1
+* Network enable Twenty Sixteen theme
+
 ## 1.7
 * Network enable "Hemingway" theme
 
