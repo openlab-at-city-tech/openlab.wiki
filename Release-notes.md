@@ -1,6 +1,32 @@
 ## 1.7.1
 * Network enable Twenty Sixteen theme
 
+* On the OpenLab admin (not network):
+  1. Activate BP Customizable Group Categories (BPCGC)
+
+* After BPCGC activation, go to 'Group Categories':  
+_When adding a category, use the 'Category Groups' check boxes to select the appropriate Group; these check boxes should be located directly below the Category description field_
+
+  1. Add the following categories to both Clubs and Projects: 
+    1. College
+    2. Community
+    4. Service
+    5. Student
+    6. Faculty
+    7. Staff
+  
+  2. Add the following categories to Projects _only_:
+    1. Coursework
+    2. Pedagogy
+    3. Curriculum
+    4. Resource
+    5. Research  
+  _**Note: on Dev Org I had some issues creating 'Research' - I ended up having to use the slug 'reasearchproj', as it appears 'research' is already taken somewhere in the DB; this may not be the case on live, but mentioning it anyway. FYI: using that slug will not affect any of the display elements for the Research term**_
+
+  3. Add the following categories to Clubs _only_:
+    1. Academic
+    2. Social
+  
 ## 1.7
 * Network enable "Hemingway" theme
 * On the OpenLab admin (not network):
