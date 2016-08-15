@@ -4,14 +4,14 @@
 ## 1.7
 * Network enable "Hemingway" theme
 * On the OpenLab admin (not network):
-1) Activate Event Organiser
-2) Activate Buddypress Event Organiser
+  1. Activate Event Organiser
+  2. Activate Buddypress Event Organiser
 
 * In the OpenLab admin (not network), under Appearance->Menus:
-1) Select the About (About Menu)
-2) From the 'Pages' box, check off 'OpenLab Calendar' and click 'Add to Menu'
-3) Drag 'OpenLab Calendar' up so it's between 'Credits' and 'Contact Us'
-4) Click 'Save Menu'
+  1. Select the About (About Menu)
+  2. From the 'Pages' box, check off 'OpenLab Calendar' and click 'Add to Menu'
+  3. Drag 'OpenLab Calendar' up so it's between 'Credits' and 'Contact Us'
+  4. Click 'Save Menu'
 
 ## 1.6.5
 * Create 'search' Help page
