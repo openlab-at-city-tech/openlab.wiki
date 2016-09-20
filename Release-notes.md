@@ -1,4 +1,4 @@
-## 1.7.2
+## 1.7.3
 
 _Project/Club Category Sorting: see ticket [#1937](http://redmine.citytech.cuny.edu/issues/1937)_
 
