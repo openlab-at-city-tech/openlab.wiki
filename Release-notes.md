@@ -1,6 +1,6 @@
 ## 1.7.2
 
-_Project/Club Category Ordering: see ticket [#1937](http://redmine.citytech.cuny.edu/issues/1937)_
+_Project/Club Category Sorting: see ticket [#1937](http://redmine.citytech.cuny.edu/issues/1937)_
 
 1. Make sure that Category Order and Taxonomy Terms Order is already activated (on OpenLab only, not network)
 
