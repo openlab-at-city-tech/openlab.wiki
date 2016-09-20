@@ -1,3 +1,51 @@
+## 1.7.2
+
+_Project/Club Category Ordering: see ticket [#1937](http://redmine.citytech.cuny.edu/issues/1937)_
+
+1. Make sure that Category Order and Taxonomy Terms Order is already activated (on OpenLab only, not network)
+
+2. If it was not initially active, after activation, go to Settings -> Taxonomy Terms Order, and configure the following:
+   1. "Minimum Level to use this plugin" to "Administrator"
+   2. "Auto Sort" to "On"
+   3. "Admin Sort" checkbox checked
+
+3. After checking activation/activation, go to Group Categories -> Sort Group Categories; using the drag n' drop interface, arrange the order of the categories as follows:
+  1. Academic
+  2. College
+  3. Community
+  4. Coursework
+  5. Curriculum
+  6. Faculty
+  7. Pedagogy
+  8. Research
+  9. Resource
+  10. Service
+  11. Social
+  12. Staff
+  13. Student
+
+4. After setting this order, scroll to the bottom of the page and click the "Update" button towards the bottom left
+
+5. The update process runs asynchronously and will display an success message once complete
+
+_**Note:** This order matches the current order on Dev Org, which is alphabetical. However, this order may change in the future, so these release notes can serve as a guide for making such updates._
+
+***
+
+_Footer Accessibility Message: see ticket [#1935](http://redmine.citytech.cuny.edu/issues/1935)_
+
+_**Note: This functionality will not go live immediately after the 1.7.2 release, however these notes will serve as a guide once the proper help content is ready. The accessibility message will only show if a corresponding help post is assigned.**_
+
+1. Go to Help->Footer Links
+
+2. In the input box "Link for Accessibility Info:", begin typing the name of the Help post the accessibility link will direct to; this is an autocomplete field, so after a few letters you should receive a list of help posts to select
+
+3. After selecting the correct help post, click "Update Footer Links"
+
+4. If you need to remove the help post for some reason - and by extension hide the accessibility message - simply delete all of the contents in the "Link for Accessibility Info:" input box and click "Update Footer Links"
+
+***
+
 ## 1.7.1
 * Network enable Twenty Sixteen theme
 
@@ -33,7 +81,7 @@ _When adding a category, use the 'Category Groups' check boxes to select the app
   1. Activate Event Organiser
   2. Activate Buddypress Event Organiser
 
-* In the OpenLab admin (not network), under Appearance->Menus:
+* In the OpenLab admin (not network), under Appearance -> Menus:
   1. Select the About (About Menu)
   2. From the 'Pages' box, check off 'OpenLab Calendar' and click 'Add to Menu'
   3. Drag 'OpenLab Calendar' up so it's between 'Credits' and 'Contact Us'
