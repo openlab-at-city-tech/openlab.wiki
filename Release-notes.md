@@ -1,3 +1,7 @@
+## 1.7.12 (Summer 2017)
+
+* 'Phone' field in Faculty and Staff xprofile groups should be changed to 'Work Phone'
+
 ## 1.7.3
 
 _Project/Club Category Sorting: see ticket [#1937](http://redmine.citytech.cuny.edu/issues/1937)_
