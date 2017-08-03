@@ -1,6 +1,7 @@
 ## 1.7.12 (Summer 2017)
 
 * 'Phone' field in Faculty and Staff xprofile groups should be changed to 'Work Phone'
+* Run openlab-primary-faculty.php wp-cli script
 
 ## 1.7.3
 
