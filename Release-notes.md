@@ -1,6 +1,9 @@
+## 1.7.14
+
+* Run openlab-primary-faculty.php wp-cli script (only if ticket is closed)
+
 ## 1.7.13
 
-* Run openlab-primary-faculty.php wp-cli script
 * Set GRAVITYPERKS_LICENSE_KEY #2136
 
 ## 1.7.12 (Summer 2017)
