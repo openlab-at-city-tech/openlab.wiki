@@ -1,6 +1,7 @@
-## 1.7.14
+## 1.7.15
 
-* Run openlab-primary-faculty.php wp-cli script (only if ticket is closed)
+* Run openlab-primary-faculty.php wp-cli script
+* Ensure that H5P plugin is visible only on bio-oer 2088
 
 ## 1.7.13
 
