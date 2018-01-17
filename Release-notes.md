@@ -1,3 +1,7 @@
+## 1.7.16 (Jan 2018)
+
+* verify HTML email settings
+
 ## 1.7.14
 
 * Run openlab-primary-faculty.php wp-cli script
