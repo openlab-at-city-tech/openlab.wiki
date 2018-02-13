@@ -1,3 +1,8 @@
+## 1.7.17 (Feb 2018)
+
+* Run openlab-files-email-type script from openlabdev.org to create email
+* For each email type, ensure that it has the proper "do not reply" notice
+
 ## 1.7.16 (Jan 2018)
 
 * verify HTML email settings
