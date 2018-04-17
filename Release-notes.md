@@ -1,3 +1,6 @@
+## 1.7.20 (Apr 2018)
+* Network-enable OpenLab Twenty Sixteen theme
+
 ## 1.7.18 (Feb 2018)
 
 * Run openlab-files-email-type script from openlabdev.org to create email
