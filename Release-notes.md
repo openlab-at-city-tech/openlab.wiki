@@ -1,3 +1,8 @@
+## 1.7.23 (Summer 2018)
+* OpenLab Badges
+    * Activate plugin
+    * Create OER badge, based on info available on openlabdev.org
+
 ## 1.7.20 (Apr 2018)
 * Network-enable OpenLab Twenty Sixteen theme
 
