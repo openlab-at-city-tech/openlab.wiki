@@ -1,3 +1,8 @@
+## 1.7.25 (Oct 2018)
+* Back up groupmeta, xprofile, usermeta tables
+* Run migration tools for academic units
+* Change profile field 'Office' to 'Office Location' (Faculty & Staff)
+
 ## 1.7.23 (Summer 2018)
 * OpenLab Badges
     * Activate plugin
