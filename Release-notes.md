@@ -1,3 +1,6 @@
+## 1.7.28 (Jan 2019)
+* Network-activate Classic Editor, and ensure proper settings on Network Dashboard
+
 ## 1.7.25 (Oct 2018)
 * Back up groupmeta, xprofile, usermeta tables
 * Run migration tools for academic units
