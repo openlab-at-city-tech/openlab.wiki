@@ -1,5 +1,6 @@
 ## 1.7.28 (Jan 2019)
 * Network-activate Classic Editor, and ensure proper settings on Network Dashboard
+* Create FYLC badge http://redmine.citytech.cuny.edu/issues/2471#change-16774
 
 ## 1.7.25 (Oct 2018)
 * Back up groupmeta, xprofile, usermeta tables
