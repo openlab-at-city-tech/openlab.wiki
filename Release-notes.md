@@ -1,5 +1,5 @@
 ## 1.7.29 (Feb 2019)
-* Create Pronouns field http://redmine.citytech.cuny.edu/issues/2456
+* Create Pronouns field http://redmine.citytech.cuny.edu/issues/2456 - must be created for Student, Faculty, Staff sections
 
 ## 1.7.28 (Jan 2019)
 * Network-activate Classic Editor, and ensure proper settings on Network Dashboard
