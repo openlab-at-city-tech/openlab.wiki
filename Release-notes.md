@@ -1,3 +1,7 @@
+## 1.7.33 (June 2019)
+* Activate buddypress-docs-in-group
+* buddypress-docs-12-migrate.php migration tool
+
 ## 1.7.29 (Feb 2019)
 * Create Pronouns field http://redmine.citytech.cuny.edu/issues/2456 - must be created for Student, Faculty, Staff sections
 * Run script to backfill portfolio settings http://redmine.citytech.cuny.edu/issues/2497#note-8
