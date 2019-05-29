@@ -1,6 +1,7 @@
 ## 1.7.33 (June 2019)
 * Activate buddypress-docs-in-group
 * buddypress-docs-12-migrate.php migration tool
+* At https://openlab.citytech.cuny.edu/wp-admin/network/admin.php?page=openlab-badges, enter short names. See http://redmine.citytech.cuny.edu/issues/2533#note-2, http://redmine.citytech.cuny.edu/issues/2543
 
 ## 1.7.29 (Feb 2019)
 * Create Pronouns field http://redmine.citytech.cuny.edu/issues/2456 - must be created for Student, Faculty, Staff sections
