@@ -1,5 +1,6 @@
 ## 1.7.34 (August 2019)
 * Flush rewrites on all sites: `wp site list --field=url | xargs -n1 -I % wp --url=% rewrite flush`
+* Network-enable themes: Koji, Hamilton
 
 ## 1.7.33 (June 2019)
 * At https://openlab.citytech.cuny.edu/wp-admin/network/admin.php?page=openlab-badges, enter short names. See http://redmine.citytech.cuny.edu/issues/2533#note-2, http://redmine.citytech.cuny.edu/issues/2543
