@@ -1,3 +1,6 @@
+## 1.7.36 (Nov 2019)
+* Run add-to-group email type setup script - see #2298
+
 ## 1.7.34 (August 2019)
 * Flush rewrites on all sites: `wp site list --field=url | xargs -n1 -I % wp --url=% rewrite flush`
 * Network-enable themes: Koji, Hamilton
