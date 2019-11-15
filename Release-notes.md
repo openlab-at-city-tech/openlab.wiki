@@ -1,5 +1,6 @@
 ## 1.7.36 (Nov 2019)
 * Run add-to-group email type setup script - see #2298
+* Network-activate Gutenberg redmine.citytech.cuny.edu/issues/2636
 
 ## 1.7.34 (August 2019)
 * Flush rewrites on all sites: `wp site list --field=url | xargs -n1 -I % wp --url=% rewrite flush`
