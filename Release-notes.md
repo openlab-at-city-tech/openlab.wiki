@@ -1,3 +1,6 @@
+## 1.7.38 (Jan 2020)
+* Run bbPress repair tools
+
 ## 1.7.36 (Nov 2019)
 * Run add-to-group email type setup script - see #2298
 * Network-activate Gutenberg redmine.citytech.cuny.edu/issues/2636
