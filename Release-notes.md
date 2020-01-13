@@ -1,6 +1,7 @@
 ## 1.7.38 (Jan 2020)
 * Run bbPress repair tools
 * Run my own bbPress repair tool http://redmine.citytech.cuny.edu/issues/2660#note-7
+* Network-enable Twenty Twenty
 
 ## 1.7.36 (Nov 2019)
 * Run add-to-group email type setup script - see #2298
