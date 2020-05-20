@@ -1,3 +1,6 @@
+## 1.7.43 (Jun 2020)
+* Add `WONDERPLUGIN_GALLERY_LICENSE_KEY` to env.php
+
 ## 1.7.38 (Jan 2020)
 * Run bbPress repair tools
 * Run my own bbPress repair tool http://redmine.citytech.cuny.edu/issues/2660#note-7
