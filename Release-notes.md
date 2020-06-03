@@ -1,5 +1,6 @@
 ## 1.7.44 (Summer 2020)
 * `git submodule init` for openlab-badges, then ensure it's stayed activated
+* Run `openlab-fill-group-blog-public.php` for http://redmine.citytech.cuny.edu/issues/2738 'Open' filter
 
 ## 1.7.43 (Jun 2020)
 * Add `WONDERPLUGIN_GALLERY_LICENSE_KEY` to env.php
