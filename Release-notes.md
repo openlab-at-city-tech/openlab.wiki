@@ -2,7 +2,7 @@
 * `git submodule init` for openlab-badges, then ensure it's stayed activated
 * Run `openlab-fill-group-blog-public.php` for http://redmine.citytech.cuny.edu/issues/2738 'Open' filter
 * Create badges as per spec, and set order
-* Define `OUTOFTHEBOX_PURCHASEID` in env.php
+* Define `OUTOFTHEBOX_PURCHASEID` and cache constants in env.php
 
 ## 1.7.43 (Jun 2020)
 * Add `WONDERPLUGIN_GALLERY_LICENSE_KEY` to env.php
