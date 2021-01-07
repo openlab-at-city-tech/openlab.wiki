@@ -1,6 +1,3 @@
-## 1.7.49 (Jan 2021)
-* Update name of 'Email Address' field to 'City Tech Email Address'
-
 ## 1.7.44 (Summer 2020)
 * `git submodule init` for openlab-badges, then ensure it's stayed activated
 * Run `openlab-fill-group-blog-public.php` for http://redmine.citytech.cuny.edu/issues/2738 'Open' filter
