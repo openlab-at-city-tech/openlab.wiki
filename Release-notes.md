@@ -1,5 +1,5 @@
 ## 1.7.53 (Summer 2021)
-* Activate openlab-favorites and run `wp ol-favorites database install`
+* Network activate openlab-favorites and run `wp ol-favorites database install`
 
 ## 1.7.44 (Summer 2020)
 * `git submodule init` for openlab-badges, then ensure it's stayed activated
