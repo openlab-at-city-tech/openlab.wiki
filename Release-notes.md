@@ -1,5 +1,6 @@
 ## 1.7.53 (Summer 2021)
 * Network activate openlab-favorites and run `wp ol-favorites database install`
+* Deactivate wp-pro-quiz using http://redmine.citytech.cuny.edu/issues/2937#note-11
 
 ## 1.7.44 (Summer 2020)
 * `git submodule init` for openlab-badges, then ensure it's stayed activated
