@@ -1,3 +1,7 @@
+## 1.7.58 (January 2022)
+* After release
+  * Network-activate Classic Widgets
+
 ## 1.7.53 (Summer 2021)
 * *BEFORE RELEASE* - Deactivate wp-pro-quiz using http://redmine.citytech.cuny.edu/issues/2937#note-11
 * Network activate openlab-favorites and run `wp ol-favorites database install`
