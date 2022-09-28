@@ -1,3 +1,6 @@
+## 1.7.64 (October 2022)
+* See http://redmine.citytech.cuny.edu/issues/3095#change-21938
+
 ## 1.7.62 (Summer 2022)
 * Create database table for group membership privacy: CREATE TABLE `wp_private_membership` ( `user_id` bigint(20) UNSIGNED NOT NULL, `group_id` bigint(20) UNSIGNED NOT NULL );
 * Network activate openlab-oembed-comments, openlab-rich-text-comments
