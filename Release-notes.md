@@ -1,3 +1,6 @@
+## 1.7.65 (November 2022)
+* Enable themes http://redmine.citytech.cuny.edu/issues/3104#change-22047
+
 ## 1.7.64 (October 2022)
 * See http://redmine.citytech.cuny.edu/issues/3095#change-21938
 
