@@ -8,6 +8,7 @@
 * Create database table for group membership privacy: CREATE TABLE `wp_private_membership` ( `user_id` bigint(20) UNSIGNED NOT NULL, `group_id` bigint(20) UNSIGNED NOT NULL );
 * Network activate openlab-oembed-comments, openlab-rich-text-comments
 * Run bp_member_type migration script from http://redmine.citytech.cuny.edu/issues/3029#change-21606
+* Set 'Account Type' registration field as non-required #3029
 
 ## 1.7.58 (January 2022)
 * After release
