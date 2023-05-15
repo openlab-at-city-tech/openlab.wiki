@@ -1,3 +1,6 @@
+## 1.7.69 (Summer 2023)
+* `git submodule update` (for openlab-import-export)
+
 ## 1.7.65 (November 2022)
 * Enable themes http://redmine.citytech.cuny.edu/issues/3104#change-22047
 
