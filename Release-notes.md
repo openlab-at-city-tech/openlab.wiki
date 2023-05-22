@@ -1,5 +1,8 @@
 ## 1.7.69 (Summer 2023)
 * `git submodule update` (for openlab-import-export)
+* Removing top-level calendar: http://redmine.citytech.cuny.edu/issues/3165
+    1. Dashboard > Appearance > Menus > About, remove item
+    2. Dashboard > Pages, trash 'OpenLab Calendar' and 'OpenLab Calendar: Upcoming'
 
 ## 1.7.65 (November 2022)
 * Enable themes http://redmine.citytech.cuny.edu/issues/3104#change-22047
