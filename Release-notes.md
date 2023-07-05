@@ -4,6 +4,7 @@
     1. Dashboard > Appearance > Menus > About, remove item
     2. Dashboard > Pages, trash 'OpenLab Calendar' and 'OpenLab Calendar: Upcoming'
 * Network activate simple-mathjax
+* Define WWPE_ENDPOINT_URL in env.php https://mathdev.citytech.cuny.edu/renderer/render-api/
 
 ## 1.7.65 (November 2022)
 * Enable themes http://redmine.citytech.cuny.edu/issues/3104#change-22047
