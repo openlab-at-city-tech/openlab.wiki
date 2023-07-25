@@ -14,6 +14,7 @@ wp bp xprofile field delete 58 --delete-data &&
 wp bp xprofile field delete 204 --delete-data &&
 wp bp xprofile field delete 218 --delete-data`
 * Run setup script for social media fields: http://redmine.citytech.cuny.edu/attachments/download/3708/openlab-social-media-fields.php
+* For each profile field group, move Pronouns to the top
 
 
 ## 1.7.65 (November 2022)
