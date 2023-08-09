@@ -13,7 +13,7 @@ wp bp xprofile field delete 212 --delete-data &&
 wp bp xprofile field delete 58 --delete-data &&
 wp bp xprofile field delete 204 --delete-data &&
 wp bp xprofile field delete 218 --delete-data`
-* Run setup script for social media fields: http://redmine.citytech.cuny.edu/attachments/download/3708/openlab-social-media-fields.php
+* Run setup script for social media fields: http://redmine.citytech.cuny.edu/attachments/download/3771/openlab-social-media-fields.php
 * For each profile field group, move Pronouns to the top
 * Setup for template picker
   * Manually create General and 'General: x' Template Categories for each group type. Be sure to associate with proper group types.
