@@ -1,5 +1,10 @@
 ## 1.7.73 (January 2024)
 * Network-activate bp-classic
+* Add distributor settings:
+```php
+define( 'OPENLAB_DISTRIBUTOR_KEY', '4a154eba03ca2e90b34c08eb65049f8f' );
+define( 'OPENLAB_DISTRIBUTOR_EMAIL', 'boone@hardg.com' );
+```
 
 ## 1.7.69 (Summer 2023)
 * `git submodule update` (for openlab-import-export)
