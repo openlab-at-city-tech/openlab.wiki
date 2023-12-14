@@ -1,3 +1,6 @@
+## 1.7.73 (January 2024)
+* Network-activate bp-classic
+
 ## 1.7.69 (Summer 2023)
 * `git submodule update` (for openlab-import-export)
 * Removing top-level calendar: http://redmine.citytech.cuny.edu/issues/3165
