@@ -1,5 +1,6 @@
 ## 1.7.73 (January 2024)
 * Network-activate bp-classic
+* Activate bp-avatar-on-register on main site
 * Add distributor settings:
 ```php
 define( 'OPENLAB_DISTRIBUTOR_KEY', '4a154eba03ca2e90b34c08eb65049f8f' );
