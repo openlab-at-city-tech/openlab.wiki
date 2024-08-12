@@ -1,3 +1,6 @@
+## 1.7.78 (Summer 2024)
+
+
 ## 1.7.73 (January 2024)
 * Network-activate bp-classic
 * Activate bp-avatar-on-register on main site
