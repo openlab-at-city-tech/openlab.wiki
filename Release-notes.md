@@ -1,3 +1,6 @@
+## January 2024
+* `wp eval '$new_field_id = xprofile_insert_field( [ "field_group_id" => 1, "type" => "textbox", "name" => "Bluesky" ] ); bp_xprofile_update_field_meta( $new_field_id, "social_media_field_type", "bluesky" );'`
+
 ## 1.7.78 (Summer 2024)
 
 
