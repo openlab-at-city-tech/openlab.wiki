@@ -1,3 +1,9 @@
+## Summer 2025
+* Resources - https://redmine.citytech.cuny.edu/issues/3537
+  * Create page Resources, slug 'resources', no content, no page template
+  * Convert 'Department Resources' to 'Resources'. Change slug to 'resource'
+  * Retag everything with 'College Resource' with 'Resources'. Delete 'College Resource' badge.
+
 ## January 2024
 * `wp eval '$new_field_id = xprofile_insert_field( [ "field_group_id" => 1, "type" => "textbox", "name" => "Bluesky" ] ); bp_xprofile_update_field_meta( $new_field_id, "social_media_field_type", "bluesky" );'`
 
