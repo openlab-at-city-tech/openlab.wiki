@@ -1,3 +1,6 @@
+## Summer 2026
+* Manage migration to openlab-module-builder - See steps at https://redmine.citytech.cuny.edu/issues/3690
+
 ## Summer 2025
 * Resources - https://redmine.citytech.cuny.edu/issues/3537
   * Create page Resources, slug 'resources', no content, no page template
