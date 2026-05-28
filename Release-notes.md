@@ -1,6 +1,7 @@
 ## Summer 2026
 * Manage migration to openlab-module-builder - See steps at https://redmine.citytech.cuny.edu/issues/3690
   * Be sure to run `git submodule init && git submodule update`
+  * You'll need a cache flush after running the update script
 
 ## Summer 2025
 * Resources - https://redmine.citytech.cuny.edu/issues/3537
